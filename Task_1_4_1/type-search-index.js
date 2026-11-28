@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ru.nsu.gorlova","l":"AssessmentType"},{"p":"ru.nsu.gorlova","l":"Grade"},{"p":"ru.nsu.gorlova","l":"Main"},{"p":"ru.nsu.gorlova","l":"RecordBook"},{"p":"ru.nsu.gorlova","l":"Subject"}];updateSearchResults();

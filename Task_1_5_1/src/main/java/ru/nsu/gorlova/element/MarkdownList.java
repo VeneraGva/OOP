@@ -50,19 +50,17 @@ public class MarkdownList extends Element {
                         counter++;
                         String eList = list.getFirst().toMarkdown();
                         sb.append("\t").append(eList.replace("\n", "\n\t"));
-                    }
-                    else {
+                    } else {
                         sb.append("1. ").append(list.getFirst().toMarkdown());
                     }
-                }
-                else {
+                } else {
                     if (list.get(i - 1) instanceof MarkdownList) {
                         counter++;
                         String eList = list.get(i - 1).toMarkdown();
                         sb.append("\n\t").append(eList.replace("\n", "\n\t"));
-                    }
-                    else {
-                        sb.append("\n").append(i - counter).append(". ").append(list.get(i - 1).toMarkdown());
+                    } else {
+                        sb.append("\n").append(i - counter).append(". ")
+                                .append(list.get(i - 1).toMarkdown());
                     }
                 }
             }
@@ -74,19 +72,16 @@ public class MarkdownList extends Element {
             if (flag) {
                 flag = false;
                 if (e instanceof MarkdownList) {
-                    String eList = e.toMarkdown();
-                    sb.append("\t").append(eList.replace("\n", "\n\t"));
-                }
-                else {
+                    String elementList = e.toMarkdown();
+                    sb.append("\t").append(elementList.replace("\n", "\n\t"));
+                } else {
                     sb.append("* ").append(e.toMarkdown());
                 }
-            }
-            else {
+            } else {
                 if (e instanceof MarkdownList) {
-                    String eList = e.toMarkdown();
-                    sb.append("\n\t").append(eList.replace("\n", "\n\t"));
-                }
-                else {
+                    String elementList = e.toMarkdown();
+                    sb.append("\n\t").append(elementList.replace("\n", "\n\t"));
+                } else {
                     sb.append("\n").append("* ").append(e.toMarkdown());
                 }
             }

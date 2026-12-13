@@ -1,7 +1,7 @@
 package ru.nsu.gorlova;
 
 /**
- * Абстрактный класс элемент
+ * Абстрактный класс элемент.
  */
 public abstract class Element {
 

@@ -135,6 +135,7 @@ public class Table extends Element {
 
         /**
          * Метод добавление строки.
+         *
          * @param cells клетки строки
          * @return текущий билдер
          */
@@ -144,7 +145,8 @@ public class Table extends Element {
             }
             List<Element> row = new ArrayList<>();
             for (Object cell : cells) {
-                row.add(cell instanceof Element ? (Element) cell : new Text.Plain(String.valueOf(cell)));
+                row.add(cell instanceof Element ?
+                        (Element) cell : new Text.Plain(String.valueOf(cell)));
             }
             if (this.header.isEmpty()) {
                 this.header = row;
@@ -200,11 +202,9 @@ public class Table extends Element {
         for (Alignment alignment : alignments) {
             if (alignment == Alignment.RIGHT) {
                 sb.append(" -----: |");
-            }
-            else if (alignment == Alignment.CENTER) {
+            } else if (alignment == Alignment.CENTER) {
                 sb.append(" :----: |");
-            }
-            else {
+            } else {
                 sb.append(" ------ |");
             }
         }

@@ -28,6 +28,7 @@ public class CodeBlock extends Element {
         this.code = code;
         this.language = language;
     }
+    
     /**
      * Конструктор класса.
      *
